@@ -13,7 +13,11 @@ It just seemed unreasonable that you shouldn't be able to run age reversal cycle
 
 Requires [Harmony](https://github.com/pardeike/HarmonyRimWorld/releases/latest).
 
-Github: https://github.com/bodil/AnimalBiosculpter
+### Credits
+
+Based on the original [Animal Biosculpter](https://steamcommunity.com/sharedfiles/filedetails/?id=2883571601) by Bodil Stokke ([source](https://github.com/bodil/AnimalBiosculpter)).
+
+Github: https://github.com/SlavRim/AnimalBiosculpter
 <!-- DESCRIPTION:END -->
 
 ## Supported versions
