@@ -1,4 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
     <AnimalBiosculpterNoPleasureCycle>Non idoneo ai cicli del piacere.</AnimalBiosculpterNoPleasureCycle>
+    <AnimalBiosculpterNoHauler>Nessun colono disponibile per trasportare l'animale e gli ingredienti.</AnimalBiosculpterNoHauler>
+    <AnimalBiosculpterQueued>In coda: un colono lo porterà dentro. Clicca per annullare.</AnimalBiosculpterQueued>
+    <AnimalBiosculpterPodQueued>Un altro animale è già in coda per questa capsula bioscultore.</AnimalBiosculpterPodQueued>
+    <AnimalBiosculpterQueuedMessage>{ANIMAL_labelShort} è in coda per un ciclo {CYCLE}. Un colono lo porterà alla capsula bioscultore insieme agli ingredienti.</AnimalBiosculpterQueuedMessage>
+    <AnimalBiosculpterIngredientDetail>{0} (ne servono {1}): {2} sulla mappa; {3} vietati, {4} riservati, {5} irraggiungibili, {6} utilizzabili.</AnimalBiosculpterIngredientDetail>
 </LanguageData>

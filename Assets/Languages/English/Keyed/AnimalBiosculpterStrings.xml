@@ -1,4 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
     <AnimalBiosculpterNoPleasureCycle>Ineligible for pleasure cycles.</AnimalBiosculpterNoPleasureCycle>
+    <AnimalBiosculpterNoHauler>No colonist is available to carry the animal and the ingredients.</AnimalBiosculpterNoHauler>
+    <AnimalBiosculpterQueued>Queued for a colonist to carry in. Click to cancel.</AnimalBiosculpterQueued>
+    <AnimalBiosculpterPodQueued>Another animal is already queued for this pod.</AnimalBiosculpterPodQueued>
+    <AnimalBiosculpterQueuedMessage>{ANIMAL_labelShort} is queued for a {CYCLE} cycle. A colonist will carry it and the ingredients to the pod.</AnimalBiosculpterQueuedMessage>
+    <AnimalBiosculpterIngredientDetail>{0} (need {1}): {2} on the map; {3} forbidden, {4} reserved, {5} unreachable, {6} usable.</AnimalBiosculpterIngredientDetail>
 </LanguageData>

@@ -1,4 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
     <AnimalBiosculpterNoPleasureCycle>쾌락 주기를 사용할 수 없습니다.</AnimalBiosculpterNoPleasureCycle>
+    <AnimalBiosculpterNoHauler>동물과 재료를 옮길 수 있는 정착민이 없습니다.</AnimalBiosculpterNoHauler>
+    <AnimalBiosculpterQueued>대기 중: 정착민이 옮겨 줄 예정입니다. 클릭하면 취소합니다.</AnimalBiosculpterQueued>
+    <AnimalBiosculpterPodQueued>이 생체 재구축기에는 이미 다른 동물이 대기 중입니다.</AnimalBiosculpterPodQueued>
+    <AnimalBiosculpterQueuedMessage>{ANIMAL_labelShort}이(가) {CYCLE} 주기를 기다리고 있습니다. 정착민이 동물과 재료를 생체 재구축기로 옮깁니다.</AnimalBiosculpterQueuedMessage>
+    <AnimalBiosculpterIngredientDetail>{0}(필요 {1}): 맵에 {2}개; 금지 {3}, 예약됨 {4}, 접근 불가 {5}, 사용 가능 {6}.</AnimalBiosculpterIngredientDetail>
 </LanguageData>

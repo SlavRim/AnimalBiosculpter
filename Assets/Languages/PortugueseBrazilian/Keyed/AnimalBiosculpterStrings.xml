@@ -1,4 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
     <AnimalBiosculpterNoPleasureCycle>Inelegível para ciclos de prazer.</AnimalBiosculpterNoPleasureCycle>
+    <AnimalBiosculpterNoHauler>Nenhum colono disponível para carregar o animal e os ingredientes.</AnimalBiosculpterNoHauler>
+    <AnimalBiosculpterQueued>Na fila para um colono carregar. Clique para cancelar.</AnimalBiosculpterQueued>
+    <AnimalBiosculpterPodQueued>Outro animal já está na fila para este bioescultor.</AnimalBiosculpterPodQueued>
+    <AnimalBiosculpterQueuedMessage>{ANIMAL_labelShort} está na fila para um ciclo de {CYCLE}. Um colono vai levá-lo ao bioescultor junto com os ingredientes.</AnimalBiosculpterQueuedMessage>
+    <AnimalBiosculpterIngredientDetail>{0} (necessário: {1}): {2} no mapa; {3} proibidos, {4} reservados, {5} inalcançáveis, {6} utilizáveis.</AnimalBiosculpterIngredientDetail>
 </LanguageData>

@@ -1,4 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
     <AnimalBiosculpterNoPleasureCycle>不适用于愉悦循环。</AnimalBiosculpterNoPleasureCycle>
+    <AnimalBiosculpterNoHauler>没有可以搬运动物和材料的殖民者。</AnimalBiosculpterNoHauler>
+    <AnimalBiosculpterQueued>已排队，等待殖民者搬入。点击取消。</AnimalBiosculpterQueued>
+    <AnimalBiosculpterPodQueued>该塑形舱已有另一只动物在排队。</AnimalBiosculpterPodQueued>
+    <AnimalBiosculpterQueuedMessage>{ANIMAL_labelShort}已排队等待“{CYCLE}”周期。殖民者会把它和材料搬到塑形舱内。</AnimalBiosculpterQueuedMessage>
+    <AnimalBiosculpterIngredientDetail>{0}（需要{1}）：地图上共{2}；禁止{3}，已被预定{4}，无法到达{5}，可用{6}。</AnimalBiosculpterIngredientDetail>
 </LanguageData>

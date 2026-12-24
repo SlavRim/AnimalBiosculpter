@@ -1,17 +1,16 @@
-#if RW_1_6_OR_GREATER
-
 using HarmonyLib;
 using JetBrains.Annotations;
 
 namespace AnimalBiosculpter.Patches;
 
 // Mirrors the vanilla logic for carrying downed colonists to a
-// biosculpter pod, but for colony animals.
+// biosculpter pod, but for colony animals that fit in the pod, whether or
+// not they are downed.
 public static class CarryToBiosculpterUtility
 {
     public static bool IsCarriableAnimal(Pawn pawn)
     {
-        return pawn.RaceProps.Animal && pawn.Faction == Faction.OfPlayer && pawn.Downed;
+        return AnimalPodUtility.IsPodAnimal(pawn);
     }
 
     public static IEnumerable<FloatMenuOption> CarryOptions(Pawn hauler, Pawn clickedPawn)
@@ -50,6 +49,8 @@ public static class CarryToBiosculpterUtility
             var reason = podComp.CannotUseNowCycleReason(cycle1) ?? podComp.CannotUseNowPawnCycleReason(hauler, clickedPawn, cycle1);
             if (reason is not null)
             {
+                reason = AnimalPodUtility.ExplainMissingIngredients(reason, podComp, clickedPawn, cycle1, hauler);
+                Log.Message($"[{BuildMetadata.ModName}] Carry {clickedPawn} to {podComp.parent} ({cycle1.Props.key}) with {hauler}: {reason}");
                 yield return FloatMenuUtility.DecoratePrioritizedTask(new FloatMenuOption(Translations.BiosculpterCannotStartCycle.Translate(cycle1.Props.label) + ": " + reason.CapitalizeFirst(), null, MenuOptionPriority.Default, null, clickedPawn), hauler, clickedPawn);
                 yield break;
             }
@@ -71,6 +72,8 @@ public static class CarryToBiosculpterUtility
     }
 }
 
+#if RW_1_6_OR_GREATER
+
 // In Rimworld 1.6 and later, the carry option is added by
 // FloatMenuOptionProvider_CarryToBiosculpterPod, which skips pawns that
 // are neither colonists nor prisoners. Append equivalent options for
@@ -84,6 +87,36 @@ public static class FloatMenuOptionProvider_CarryToBiosculpterPod_GetOptionsFor_
         if (CarryToBiosculpterUtility.IsCarriableAnimal(clickedPawn) && context.FirstSelectedPawn is not null)
         {
             __result = __result.Concat(CarryToBiosculpterUtility.CarryOptions(context.FirstSelectedPawn, clickedPawn));
+        }
+    }
+}
+
+#endif
+
+#if !RW_1_6_OR_GREATER
+
+// Before Rimworld 1.6 the vanilla carry options are added by
+// FloatMenuMakerMap.AddHumanlikeOrders, which only looks at colonists and
+// prisoners. Append the same options for colony animals under the click.
+[UsedImplicitly(ImplicitUseTargetFlags.WithMembers)]
+[HarmonyPatch(typeof(FloatMenuMakerMap), nameof(FloatMenuMakerMap.AddHumanlikeOrders))]
+public static class FloatMenuMakerMap_AddHumanlikeOrders_Patch
+{
+    private static readonly TargetingParameters AnimalTargets = new()
+    {
+        canTargetPawns = true,
+        canTargetBuildings = false,
+        canTargetItems = false
+    };
+
+    public static void Postfix(Vector3 clickPos, Pawn pawn, List<FloatMenuOption> opts)
+    {
+        foreach (var target in GenUI.TargetsAt(clickPos, AnimalTargets, thingsOnly: true))
+        {
+            if (target.Thing is Pawn animal && animal != pawn && CarryToBiosculpterUtility.IsCarriableAnimal(animal))
+            {
+                opts.AddRange(CarryToBiosculpterUtility.CarryOptions(pawn, animal));
+            }
         }
     }
 }

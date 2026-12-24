@@ -10,5 +10,6 @@ public class AnimalBiosculpter : Mod
     {
         Instance = this;
         HarmonyPatcher.Apply();
+        Log.Message($"[{BuildMetadata.ModName}] {BuildMetadata.Summary}.");
     }
 }

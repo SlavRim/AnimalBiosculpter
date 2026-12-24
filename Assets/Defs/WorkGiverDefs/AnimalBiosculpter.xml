@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <WorkGiverDef>
+        <defName>AnimalBiosculpter_CarryAnimalToPod</defName>
+        <label>carry animals to biosculpter pods</label>
+        <giverClass>AnimalBiosculpter.WorkGiver_CarryAnimalToBiosculpterPod</giverClass>
+        <workType>Hauling</workType>
+        <verb>carry to biosculpter pod</verb>
+        <gerund>carrying to biosculpter pod</gerund>
+        <priorityInType>70</priorityInType>
+        <requiredCapacities>
+            <li>Manipulation</li>
+        </requiredCapacities>
+    </WorkGiverDef>
+</Defs>

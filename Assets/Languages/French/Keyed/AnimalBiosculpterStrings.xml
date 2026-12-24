@@ -1,4 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
     <AnimalBiosculpterNoPleasureCycle>Inéligible aux cycles de plaisir.</AnimalBiosculpterNoPleasureCycle>
+    <AnimalBiosculpterNoHauler>Aucun colon n'est disponible pour porter l'animal et les ingrédients.</AnimalBiosculpterNoHauler>
+    <AnimalBiosculpterQueued>En attente : un colon l'y portera. Cliquez pour annuler.</AnimalBiosculpterQueued>
+    <AnimalBiosculpterPodQueued>Un autre animal est déjà en attente pour cette capsule de biosculptage.</AnimalBiosculpterPodQueued>
+    <AnimalBiosculpterQueuedMessage>{ANIMAL_labelShort} est en attente d'un cycle {CYCLE}. Un colon l'apportera à la capsule de biosculptage avec les ingrédients.</AnimalBiosculpterQueuedMessage>
+    <AnimalBiosculpterIngredientDetail>{0} (il en faut {1}) : {2} sur la carte ; {3} interdits, {4} réservés, {5} inaccessibles, {6} utilisables.</AnimalBiosculpterIngredientDetail>
 </LanguageData>

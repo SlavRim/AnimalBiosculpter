@@ -10,6 +10,8 @@ It just seemed unreasonable that you shouldn't be able to run age reversal cycle
 - Medic cycles will cure animal flu and plague.
 - Regeneration cycles will restore missing paws and (crucially) tails.
 - Animals don't have moods, so they can't undergo pleasure cycles.
+- Animals don't walk into the pod. Pick the animal in the pod's cycle menu to queue it: any colonist who can do hauling and basic work then collects the cycle's ingredients (such as glitterworld medicine), carries the animal in and loads it. Pick the queued animal again to cancel.
+- Only animals up to human size fit in the pod; larger ones are left out.
 
 Requires [Harmony](https://github.com/pardeike/HarmonyRimWorld/releases/latest).
 

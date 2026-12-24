@@ -1,21 +1,60 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+    Written to tolerate other mods that edit the biosculpter pod defs (cycle durations, ingredients,
+    parent defs, extra pods): the cycles are found by their compClass wherever they are, each entry is
+    only added when it is missing, and a cycle that lacks the list is skipped instead of raising an error.
+-->
 <Patch>
-    <Operation Class="PatchOperationAdd">
-        <xpath>
-            Defs/ThingDef[@ParentName="BuildingBase"]/comps/li[@Class="CompProperties_BiosculpterPod_HealingCycle"]/compClass[text()="CompBiosculpterPod_MedicCycle"]/parent::li/conditionsToPossiblyCure
-        </xpath>
-        <value>
-            <li>Animal_Flu</li>
-            <li>Animal_Plague</li>
-        </value>
+    <Operation Class="PatchOperationConditional">
+        <success>Always</success>
+        <xpath>Defs/ThingDef/comps/li[compClass="CompBiosculpterPod_MedicCycle"]/conditionsToPossiblyCure</xpath>
+        <match Class="PatchOperationConditional">
+            <xpath>Defs/ThingDef/comps/li[compClass="CompBiosculpterPod_MedicCycle"]/conditionsToPossiblyCure/li[text()="Animal_Flu"]</xpath>
+            <nomatch Class="PatchOperationAdd">
+                <xpath>Defs/ThingDef/comps/li[compClass="CompBiosculpterPod_MedicCycle"]/conditionsToPossiblyCure</xpath>
+                <value>
+                    <li>Animal_Flu</li>
+                </value>
+            </nomatch>
+        </match>
     </Operation>
-    <Operation Class="PatchOperationAdd">
-        <xpath>
-            Defs/ThingDef[@ParentName="BuildingBase"]/comps/li[@Class="CompProperties_BiosculpterPod_HealingCycle"]/compClass[text()="CompBiosculpterPod_RegenerationCycle"]/parent::li/bodyPartsToRestore
-        </xpath>
-        <value>
-            <li>Paw</li>
-            <li>Tail</li>
-        </value>
+    <Operation Class="PatchOperationConditional">
+        <success>Always</success>
+        <xpath>Defs/ThingDef/comps/li[compClass="CompBiosculpterPod_MedicCycle"]/conditionsToPossiblyCure</xpath>
+        <match Class="PatchOperationConditional">
+            <xpath>Defs/ThingDef/comps/li[compClass="CompBiosculpterPod_MedicCycle"]/conditionsToPossiblyCure/li[text()="Animal_Plague"]</xpath>
+            <nomatch Class="PatchOperationAdd">
+                <xpath>Defs/ThingDef/comps/li[compClass="CompBiosculpterPod_MedicCycle"]/conditionsToPossiblyCure</xpath>
+                <value>
+                    <li>Animal_Plague</li>
+                </value>
+            </nomatch>
+        </match>
+    </Operation>
+    <Operation Class="PatchOperationConditional">
+        <success>Always</success>
+        <xpath>Defs/ThingDef/comps/li[compClass="CompBiosculpterPod_RegenerationCycle"]/bodyPartsToRestore</xpath>
+        <match Class="PatchOperationConditional">
+            <xpath>Defs/ThingDef/comps/li[compClass="CompBiosculpterPod_RegenerationCycle"]/bodyPartsToRestore/li[text()="Paw"]</xpath>
+            <nomatch Class="PatchOperationAdd">
+                <xpath>Defs/ThingDef/comps/li[compClass="CompBiosculpterPod_RegenerationCycle"]/bodyPartsToRestore</xpath>
+                <value>
+                    <li>Paw</li>
+                </value>
+            </nomatch>
+        </match>
+    </Operation>
+    <Operation Class="PatchOperationConditional">
+        <success>Always</success>
+        <xpath>Defs/ThingDef/comps/li[compClass="CompBiosculpterPod_RegenerationCycle"]/bodyPartsToRestore</xpath>
+        <match Class="PatchOperationConditional">
+            <xpath>Defs/ThingDef/comps/li[compClass="CompBiosculpterPod_RegenerationCycle"]/bodyPartsToRestore/li[text()="Tail"]</xpath>
+            <nomatch Class="PatchOperationAdd">
+                <xpath>Defs/ThingDef/comps/li[compClass="CompBiosculpterPod_RegenerationCycle"]/bodyPartsToRestore</xpath>
+                <value>
+                    <li>Tail</li>
+                </value>
+            </nomatch>
+        </match>
     </Operation>
 </Patch>

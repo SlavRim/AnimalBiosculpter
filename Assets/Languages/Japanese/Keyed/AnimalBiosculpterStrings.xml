@@ -1,4 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
     <AnimalBiosculpterNoPleasureCycle>快楽サイクルの対象外です。</AnimalBiosculpterNoPleasureCycle>
+    <AnimalBiosculpterNoHauler>動物と材料を運べる入植者がいません。</AnimalBiosculpterNoHauler>
+    <AnimalBiosculpterQueued>待機中：入植者が運び込みます。クリックでキャンセル。</AnimalBiosculpterQueued>
+    <AnimalBiosculpterPodQueued>この生体改造ポッドには別の動物がすでに待機しています。</AnimalBiosculpterPodQueued>
+    <AnimalBiosculpterQueuedMessage>{ANIMAL_labelShort}が{CYCLE}サイクルの待機列に入りました。入植者が動物と材料を生体改造ポッドへ運びます。</AnimalBiosculpterQueuedMessage>
+    <AnimalBiosculpterIngredientDetail>{0}（必要数{1}）：マップ上に{2}。禁止{3}、予約済み{4}、到達不可{5}、使用可能{6}。</AnimalBiosculpterIngredientDetail>
 </LanguageData>

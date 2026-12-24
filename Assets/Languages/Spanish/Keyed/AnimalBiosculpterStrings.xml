@@ -1,4 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
     <AnimalBiosculpterNoPleasureCycle>No apto para ciclos de placer.</AnimalBiosculpterNoPleasureCycle>
+    <AnimalBiosculpterNoHauler>No hay ningún colono disponible para llevar al animal y los ingredientes.</AnimalBiosculpterNoHauler>
+    <AnimalBiosculpterQueued>En cola para que un colono la lleve. Haz clic para cancelar.</AnimalBiosculpterQueued>
+    <AnimalBiosculpterPodQueued>Ya hay otro animal en cola para esta cápsula de bioescultura.</AnimalBiosculpterPodQueued>
+    <AnimalBiosculpterQueuedMessage>{ANIMAL_labelShort} está en cola para un ciclo de {CYCLE}. Un colono la llevará a la cápsula de bioescultura junto con los ingredientes.</AnimalBiosculpterQueuedMessage>
+    <AnimalBiosculpterIngredientDetail>{0} (se necesitan {1}): {2} en el mapa; {3} prohibidos, {4} reservados, {5} inalcanzables, {6} utilizables.</AnimalBiosculpterIngredientDetail>
 </LanguageData>

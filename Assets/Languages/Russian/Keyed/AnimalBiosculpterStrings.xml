@@ -1,4 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
     <AnimalBiosculpterNoPleasureCycle>Не подходит для циклов удовольствия.</AnimalBiosculpterNoPleasureCycle>
+    <AnimalBiosculpterNoHauler>Нет колониста, который мог бы отнести животное и ингредиенты.</AnimalBiosculpterNoHauler>
+    <AnimalBiosculpterQueued>В очереди: колонист отнесёт животное в биоскульптор. Нажмите, чтобы отменить.</AnimalBiosculpterQueued>
+    <AnimalBiosculpterPodQueued>В очередь на этот биоскульптор уже поставлено другое животное.</AnimalBiosculpterPodQueued>
+    <AnimalBiosculpterQueuedMessage>{ANIMAL_labelShort} ожидает цикл «{CYCLE}». Колонист отнесёт животное и ингредиенты в биоскульптор.</AnimalBiosculpterQueuedMessage>
+    <AnimalBiosculpterIngredientDetail>{0} (нужно {1}): на карте {2}; запрещено {3}, зарезервировано {4}, недоступно {5}, пригодно {6}.</AnimalBiosculpterIngredientDetail>
 </LanguageData>

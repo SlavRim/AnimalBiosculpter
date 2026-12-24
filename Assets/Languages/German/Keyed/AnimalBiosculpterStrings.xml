@@ -1,4 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
     <AnimalBiosculpterNoPleasureCycle>Für Vergnügungszyklen nicht geeignet.</AnimalBiosculpterNoPleasureCycle>
+    <AnimalBiosculpterNoHauler>Kein Kolonist verfügbar, der das Tier und die Zutaten tragen kann.</AnimalBiosculpterNoHauler>
+    <AnimalBiosculpterQueued>Eingereiht: Ein Kolonist trägt das Tier hinein. Zum Abbrechen klicken.</AnimalBiosculpterQueued>
+    <AnimalBiosculpterPodQueued>Für diese Bioformerkapsel ist bereits ein anderes Tier eingereiht.</AnimalBiosculpterPodQueued>
+    <AnimalBiosculpterQueuedMessage>{ANIMAL_labelShort} ist für einen {CYCLE}-Zyklus eingereiht. Ein Kolonist bringt das Tier und die Zutaten zur Bioformerkapsel.</AnimalBiosculpterQueuedMessage>
+    <AnimalBiosculpterIngredientDetail>{0} (benötigt: {1}): {2} auf der Karte; {3} verboten, {4} reserviert, {5} unerreichbar, {6} nutzbar.</AnimalBiosculpterIngredientDetail>
 </LanguageData>

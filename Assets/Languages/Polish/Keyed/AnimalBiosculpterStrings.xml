@@ -1,4 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
     <AnimalBiosculpterNoPleasureCycle>Nie kwalifikuje się do cykli przyjemności.</AnimalBiosculpterNoPleasureCycle>
+    <AnimalBiosculpterNoHauler>Brak dostępnego kolonisty, który mógłby zanieść zwierzę i składniki.</AnimalBiosculpterNoHauler>
+    <AnimalBiosculpterQueued>W kolejce: kolonista go zaniesie. Kliknij, aby anulować.</AnimalBiosculpterQueued>
+    <AnimalBiosculpterPodQueued>Do tej kapsuły czeka już inne zwierzę.</AnimalBiosculpterPodQueued>
+    <AnimalBiosculpterQueuedMessage>{ANIMAL_labelShort} czeka w kolejce na cykl: {CYCLE}. Kolonista zaniesie je i składniki do kapsuły.</AnimalBiosculpterQueuedMessage>
+    <AnimalBiosculpterIngredientDetail>{0} (potrzeba: {1}): {2} na mapie; {3} zakazane, {4} zarezerwowane, {5} nieosiągalne, {6} użyteczne.</AnimalBiosculpterIngredientDetail>
 </LanguageData>
