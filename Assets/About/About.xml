@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>Animal Biosculpter</name>
+	<authors>
+		<li>Bodil</li>
+		<li>Sl4vP0weR</li>
+	</authors>
+	<packageId>bodilpwnz.AnimalBiosculpter</packageId>
+	<supportedVersions>
+		<li>1.4</li>
+		<li>1.5</li>
+		<li>1.6</li>
+		<li>1.7</li>
+	</supportedVersions>
+	<description><![CDATA[This mod patches biosculpter pods to accept your animals as well as your colonists.
+
+It just seemed unreasonable that you shouldn't be able to run age reversal cycles on your dogs to keep them young forever.
+
+<b>Notes</b>
+• Medic cycles will cure animal flu and plague.
+• Regeneration cycles will restore missing paws and (crucially) tails.
+• Animals don't have moods, so they can't undergo pleasure cycles.
+
+Requires Harmony (https://github.com/pardeike/HarmonyRimWorld/releases/latest).
+
+Github: https://github.com/bodil/AnimalBiosculpter]]></description>
+	<url>https://github.com/SlavRim/AnimalBiosculpter</url>
+	<modDependencies>
+		<li>
+			<packageId>brrainz.harmony</packageId>
+			<displayName>Harmony</displayName>
+			<steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+			<downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+		</li>
+	</modDependencies>
+	<loadAfter>
+		<li>brrainz.harmony</li>
+	</loadAfter>
+</ModMetaData>
