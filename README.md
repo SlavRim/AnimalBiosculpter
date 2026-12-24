@@ -17,7 +17,7 @@ Requires [Harmony](https://github.com/pardeike/HarmonyRimWorld/releases/latest).
 
 Based on the original [Animal Biosculpter](https://steamcommunity.com/sharedfiles/filedetails/?id=2883571601) by Bodil Stokke ([source](https://github.com/bodil/AnimalBiosculpter)).
 
-Github: https://github.com/SlavRim/AnimalBiosculpter
+[Github source code](https://github.com/SlavRim/AnimalBiosculpter)
 <!-- DESCRIPTION:END -->
 
 ## Supported versions
@@ -33,9 +33,8 @@ Github: https://github.com/SlavRim/AnimalBiosculpter
 
 See [AGENTS.md](AGENTS.md) for build instructions.
 
-## Licence
+## [License](LICENSE.md)
 
 Copyright 2022 Bodil Stokke
 
-This software is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL
-was not distributed with this file, You can obtain one at http://mozilla.org/MPL/2.0/.
+This software is subject to the terms of the Mozilla Public License, v. 2.0.

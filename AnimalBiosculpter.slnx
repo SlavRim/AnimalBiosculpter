@@ -14,7 +14,7 @@
 		<File Path=".gitignore" />
 		<File Path="AGENTS.md" />
 		<File Path="global.json" />
-		<File Path="LICENCE.md" />
+		<File Path="LICENSE.md" />
 		<File Path="LocalPaths.props" />
 		<File Path="README.md" />
 		<File Path="versions.json" />
